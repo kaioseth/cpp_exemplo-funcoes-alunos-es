@@ -28,7 +28,7 @@ int main() {
     cout << "Tamanho do texto: " << retornaTamanhoTexto(texto) << endl << endl;
     cout << "Em caixa alta: " << converteTextoParaMaiusculo(texto) << endl << endl;
 
-    if (validaTextoContemPalavra(texto, "k")) {
+    if (validaTextoContemPalavra(texto, "k") || validaTextoContemPalavra(texto, "K")) {
         cout << "O texto digitado contem a letra 'k'" << endl << endl;
     } else {
         cout << "O texto NAO contem a letra 'k'" << endl << endl;
